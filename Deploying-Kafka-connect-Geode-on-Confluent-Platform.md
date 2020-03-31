@@ -13,7 +13,7 @@ Build the connector jar using the command `mvn package`
 Install the Confluent Platform 
 Confluent on perm [Download Confluent Platform](https://www.confluent.io/download/?utm_medium=sem&utm_source=google&utm_campaign=ch.sem_br.brand_tp.prs_tgt.confluent-brand_mt.mbm_rgn.namer_lng.eng_dv.all&utm_term=%2Bconfluent%20%2Binstall&creative=&device=c&placement=&gclid=EAIaIQobChMI8JHD0svF6AIVgcBkCh3Q3QFlEAAYASAAEgLUbPD_BwE)
 
-Confluent Platform [Platform documentation link](https://docs.confluent.io/current/installation/installing_cp/index.html#installation)
+Confluent Platform Documentation: [documentation link](https://docs.confluent.io/current/installation/installing_cp/index.html#installation)
 
 ### Step 4:
 Open terminal and navigate to share folder in the Confluent Platform directory
